@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectaEI - Explora sin Límites</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Connecta<span class="dot">.</span>EI</a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#experience">Experiencia</a></li>
+                <li><a href="#destinations">Destinos</a></li>
+                <li><a href="#contact" class="btn-nav">¡Vamos!</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="animate-text">Tu Aventura <br>Comienza Aquí</h1>
+            <p class="animate-text delay-1">Estudia, viaja y conecta con el mundo. La experiencia internacional que
+                cambiará tu vida.</p>
+            <div class="hero-btns animate-text delay-2">
+                <a href="#contact" class="btn btn-primary">Inicia tu Viaje</a>
+                <a href="#" class="btn btn-secondary"><i class="fas fa-play"></i> Ver Video</a>
+            </div>
+        </div>
+        <!-- Background Image handled in CSS or inline style for dynamic url -->
+        <div class="hero-bg" style="background-image: url('../../students_cheering_travel_1763815680341.png');"></div>
+    </header>
+
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-title">
+                <h2>Vive la Experiencia</h2>
+                <span class="underline"></span>
+            </div>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-plane-departure"></i></div>
+                    <h3>Viaja</h3>
+                    <p>Descubre nuevos horizontes y culturas fascinantes.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Aprende</h3>
+                    <p>Domina un nuevo idioma o especialízate en tu carrera.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <h3>Conecta</h3>
+                    <p>Haz amigos de todo el mundo y expande tu red.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="section destinations">
+        <div class="diagonal-bg"></div>
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-text">
+                    <h2>Destinos Increíbles</h2>
+                    <p>Desde los campus históricos de Europa hasta las vibrantes ciudades de América. Tenemos el lugar
+                        perfecto para ti.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Asesoría 100% personalizada</li>
+                        <li><i class="fas fa-check-circle"></i> Trámites de visa simplificados</li>
+                        <li><i class="fas fa-check-circle"></i> Alojamiento seguro</li>
+                    </ul>
+                    <a href="#" class="btn btn-dark">Descargar Catálogo <i class="fas fa-qrcode"></i></a>
+                </div>
+                <div class="split-image">
+                    <div class="image-stack">
+                        <img src="../../hero_student_campus_uk_1763815727098.png" alt="Campus UK" class="img-1">
+                        <img src="../../hero_student_group_paris_1763814944328.png" alt="Paris" class="img-2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-box">
+                <div class="contact-left">
+                    <h2>¿Listo para despegar?</h2>
+                    <p>Déjanos tus datos y diseñaremos tu plan de estudios ideal.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" placeholder="Nombre" required>
+                        <input type="email" placeholder="Email" required>
+                        <select>
+                            <option value="">Interés Principal</option>
+                            <option value="idiomas">Idiomas</option>
+                            <option value="u">Universidad</option>
+                            <option value="summer">Summer Camp</option>
+                        </select>
+                        <button type="submit" class="btn btn-full">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Connecta Educación Internacional &copy; 2024. <br> <small>Designed for the bold.</small></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
